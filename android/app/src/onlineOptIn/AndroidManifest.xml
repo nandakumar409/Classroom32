@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only the opt-in AI build can reach the network. AI stays off until the user consents. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+</manifest>
